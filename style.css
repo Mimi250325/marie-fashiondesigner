@@ -1,0 +1,300 @@
+/* ================================
+   GENERAL - Body
+================================ */
+body {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+  margin: 0;
+  padding: 0;
+  background-color: #0d0d0d;
+  color: #e8e8e8;
+  line-height: 1.9;
+}
+
+/* ================================
+   CONTAINER
+================================ */
+.container {
+  width: 960px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ================================
+   BANNER
+================================ */
+.banner {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url('background.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 160px 0;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.banner-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: #d4829a;
+  margin: 0 0 16px 0;
+}
+
+.banner h1 {
+  font-family: 'Cormorant Garamond', serif;
+  color: white;
+  font-size: 72px;
+  font-weight: 300;
+  margin: 0 0 10px 0;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+}
+
+.banner h2 {
+  font-family: 'Cormorant Garamond', serif;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 22px;
+  font-weight: 300;
+  font-style: italic;
+  margin: 0 0 50px 0;
+  letter-spacing: 1px;
+}
+
+/* ================================
+   HEADERS
+================================ */
+h1, h2, h3 {
+  font-family: 'Cormorant Garamond', serif;
+  color: #ffffff;
+}
+
+h2 {
+  font-size: 30px;
+  font-weight: 400;
+  letter-spacing: 2px;
+}
+
+h3 {
+  font-size: 15px;
+  font-weight: 600;
+  font-family: 'Montserrat', sans-serif;
+  color: #ffffff;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin: 0;
+  padding: 18px 20px;
+}
+
+.section-title {
+  text-align: center;
+  margin: 60px 0 10px;
+  text-transform: uppercase;
+  font-size: 26px;
+  letter-spacing: 4px;
+  color: white;
+}
+
+/* ================================
+   LINKS
+================================ */
+a {
+  color: #d4829a;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #b86080;
+}
+
+/* ================================
+   BOUTONS
+================================ */
+.btn-rose {
+  display: inline-block;
+  background-color: transparent;
+  color: white;
+  padding: 14px 40px;
+  border: 1px solid #d4829a;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-rose:hover {
+  background-color: #d4829a;
+  color: white;
+}
+
+.btn-rose-small {
+  display: inline-block;
+  background-color: #d4829a;
+  color: white;
+  padding: 10px 28px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-rose-small:hover {
+  background-color: #b86080;
+  color: white;
+}
+
+/* ================================
+   CARDS BLANCHES
+================================ */
+.card-white {
+  background: #1a1a1a;
+  padding: 50px;
+  border: 1px solid #2a2a2a;
+  margin: 30px 0;
+  transition: border-color 0.3s ease;
+}
+
+.card-white:hover {
+  border-color: #d4829a;
+}
+
+/* ================================
+   PROFIL ROW
+================================ */
+.profile-row {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.profile-text {
+  flex: 1;
+}
+
+/* ================================
+   AVATAR
+================================ */
+.avatar {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 50%;
+  border: 2px solid #d4829a;
+  flex-shrink: 0;
+}
+
+/* ================================
+   SUBTITLE
+================================ */
+.subtitle {
+  color: #d4829a;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-top: -10px;
+  margin-bottom: 20px;
+}
+
+/* ================================
+   UTILITIES
+================================ */
+.text-center {
+  text-align: center;
+}
+
+/* ================================
+   GRILLE DE CARDS
+================================ */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 20px 0;
+  gap: 2px;
+}
+
+.card {
+  flex-basis: 200px;
+  flex-grow: 1;
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  overflow: hidden;
+  transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.card:hover {
+  border-color: #d4829a;
+  transform: translateY(-4px);
+}
+
+.card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.card:hover img {
+  transform: scale(1.04);
+}
+
+/* ================================
+   LIST INLINE - Footer
+================================ */
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+  margin: 20px 0 0;
+}
+
+.list-inline > li {
+  display: inline;
+  padding: 0 24px;
+}
+
+.list-inline > li a {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #999999;
+  transition: color 0.3s ease;
+}
+
+.list-inline > li a:hover {
+  color: #d4829a;
+}
+
+/* ================================
+   FOOTER
+================================ */
+#footer-card {
+  background-color: #111111;
+  border-color: #222222;
+  margin-bottom: 0;
+  padding: 60px;
+}
+
+#footer-card h2 {
+  color: white;
+  font-size: 22px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.footer-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #d4829a;
+  margin-bottom: 8px;
+}
